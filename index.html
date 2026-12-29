@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Racetech — DJ from Medellín, based in Hamburg. Hardtrance, hardbounce and industrial energy. Listen to sets and get in touch for bookings.">
+    <meta name="theme-color" content="#101010">
+    <title>RACETECH — Live energy</title>
+    <link rel="icon" href="assets/images/symbol.png">
+    <link rel="stylesheet" href="assets/css/style.css?v=38">
+</head>
+<body class="concept-3">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <a class="brand" href="#" aria-label="Racetech — home"><img src="assets/images/wordmark.png" alt="RACETECH" width="270" height="50"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" data-aria="menu"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main navigation">
+        <a href="#music" data-t="navMusic"></a>
+        <a href="#artist" data-t="navStory"></a>
+        <a href="#live" data-t="navLive"></a>
+        <a href="#gallery" data-t="navGallery"></a>
+        <a class="nav-booking" href="#booking" data-t="navBooking"></a>
+    </nav>
+    <div class="languages" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+</header>
+
+<main id="main">
+
+<section class="hero hero-film">
+    <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/racetech-hero-poster.webp" aria-hidden="true">
+        <source src="assets/video/racetech-hero.mp4?v=2" type="video/mp4">
+    </video>
+    <div class="film-shade"></div>
+    <div class="film-topline"><span><i></i><span data-t="videoTag"></span></span><span data-t="origin"></span></div>
+    <div class="film-title">
+        <p class="eyebrow" data-t="discipline"></p>
+        <h1 data-html="hero3"></h1>
+        <p class="hero-intro" data-t="intro"></p>
+        <div class="hero-actions">
+            <a href="#music" class="button primary"><span data-t="listen"></span> ↗</a>
+            <a href="#booking" class="text-link" data-t="book"></a>
+        </div>
+    </div>
+    <div class="social-links" aria-label="Social media">
+        <a href="https://www.instagram.com/racetech_music/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://soundcloud.com/racetechmusic" target="_blank" rel="noopener noreferrer">SoundCloud ↗</a>
+        <a href="https://www.youtube.com/watch?v=XJjo_B0Bx7A" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+    </div>
+    <div class="film-bottom">
+        <span>145—155 BPM / EST. 2018</span>
+        <button id="video-toggle" type="button" data-t="playVideo"></button>
+        <a href="#music" data-t="scroll"></a>
+    </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><span data-t="strip"></span><span>145—155 BPM</span><span data-t="discipline"></span></div>
+
+<div class="section-blend pink-to-light" aria-hidden="true"></div>
+<section class="section music-section" id="music">
+    <div class="music-watermarks" aria-hidden="true">
+        <img class="music-mark music-mark-1" src="assets/images/monogram.png" alt="" loading="lazy">
+        <img class="music-mark music-mark-2" src="assets/images/monogram.png" alt="" loading="lazy">
+        <img class="music-mark music-mark-3" src="assets/images/monogram.png" alt="" loading="lazy">
+        <img class="music-mark music-mark-4" src="assets/images/monogram.png" alt="" loading="lazy">
+    </div>
+    <div class="section-heading">
+        <div><p class="eyebrow" data-t="musicEyebrow"></p><h2 data-html="musicTitle"></h2></div>
+        <p class="section-intro" data-t="musicDesc"></p>
+    </div>
+    <div class="music-grid">
+        <div class="sessions">
+            <p class="eyebrow" data-t="selected"></p>
+            <article class="session">
+                <span class="session-number">01</span>
+                <div class="session-info">
+                    <p>RACETECH</p>
+                    <h3>Summer Edition</h3>
+                    <a href="https://soundcloud.com/racetechmusic/racetech-session-summer-edition" target="_blank" rel="noopener noreferrer" data-t="openSound"></a>
+                </div>
+                <button class="round-play" data-player="summer" data-aria="play">▶</button>
+                <div class="embed-space" id="player-summer"></div>
+            </article>
+            <article class="session">
+                <span class="session-number">02</span>
+                <div class="session-info">
+                    <p>RACETECH</p>
+                    <h3>Symphonie</h3>
+                    <a href="https://soundcloud.com/racetechmusic/symphonie" target="_blank" rel="noopener noreferrer" data-t="openSound"></a>
+                </div>
+                <button class="round-play" data-player="symphonie" data-aria="play">▶</button>
+                <div class="embed-space" id="player-symphonie"></div>
+            </article>
+            <article class="session">
+                <span class="session-number">03</span>
+                <div class="session-info">
+                    <p>RACETECH</p>
+                    <h3>Enter the Frequency</h3>
+                    <a href="https://soundcloud.com/racetechmusic/racetech-enter-the-frequency" target="_blank" rel="noopener noreferrer" data-t="openSound"></a>
+                </div>
+                <button class="round-play" data-player="frequency" data-aria="play">▶</button>
+                <div class="embed-space" id="player-frequency"></div>
+            </article>
+            <p class="player-notice" data-t="playerNotice"></p>
+        </div>
+        <article class="video-feature">
+            <div class="video-cover">
+                <img src="assets/images/live-blue.webp" alt="Racetech at the decks" loading="lazy" width="1200" height="800">
+                <button class="round-play" data-player="youtube" data-aria="watch">▶</button>
+                <span class="video-caption" data-t="official"></span>
+                <div class="embed-space" id="player-youtube"></div>
+            </div>
+            <p id="youtube-status" class="player-notice" role="status" hidden></p>
+            <div class="video-copy">
+                <h3 data-t="videoTitle"></h3>
+                <a href="https://www.youtube.com/watch?v=XJjo_B0Bx7A" target="_blank" rel="noopener noreferrer" data-t="openYoutube"></a>
+            </div>
+            <p data-t="videoDesc"></p>
+        </article>
+    </div>
+</section>
+
+<div class="section-blend light-to-dark" aria-hidden="true"></div>
+<section class="section artist-section" id="artist">
+    <div class="artist-watermarks" aria-hidden="true">
+        <img class="artist-watermark artist-watermark-1" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-2" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-3" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-4" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-5" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-6" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-7" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-8" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+        <img class="artist-watermark artist-watermark-9" src="assets/images/rtch-watermark.png" alt="" loading="lazy">
+    </div>
+    <div class="artist-visual">
+        <img src="assets/images/hero-portrait.webp" alt="Racetech wearing sunglasses in black and white" loading="lazy" width="900" height="1350">
+        <span class="image-note">RACETECH / PORTRAIT</span>
+        <img class="portrait-mark" src="assets/images/symbol.png" alt="" loading="lazy">
+    </div>
+    <div class="artist-copy">
+        <p class="eyebrow" data-t="storyEye"></p>
+        <h2 data-html="storyTitle"></h2>
+        <h3 data-t="storyLead"></h3>
+        <p data-t="bio"></p>
+        <p data-t="bio2"></p>
+        <p data-t="bio3"></p>
+        <a class="collective-link" href="https://www.instagram.com/techno_race/" target="_blank" rel="noopener noreferrer">Technorace / Medellín ↗</a>
+        <dl class="artist-facts">
+            <div><dt data-t="fromLabel"></dt><dd data-t="from"></dd></div>
+            <div><dt data-t="baseLabel"></dt><dd data-t="base"></dd></div>
+            <div><dt data-t="activeLabel"></dt><dd>2018</dd></div>
+        </dl>
+    </div>
+</section>
+
+<div class="section-blend dark-to-pink" aria-hidden="true"></div>
+<section class="section live-section" id="live">
+    <div class="event-watermarks" aria-hidden="true">
+        <img class="event-watermark event-watermark-1" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-2" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-3" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-4" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-5" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-6" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-7" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-8" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+        <img class="event-watermark event-watermark-9" src="assets/images/event-skull-r.png" alt="" loading="lazy">
+    </div>
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow" data-t="liveEye"></p>
+            <h2 data-html="liveTitle"></h2>
+        </div>
+        <span class="live-signal"><i></i><span data-t="upcoming"></span></span>
+    </div>
+
+    <div class="event-showcase" id="event-container">
+        <!-- Cards loaded dynamically from event-loader.js -->
+    </div>
+
+    <div class="event-showcase" id="event-container-archived" hidden></div>
+
+    <div class="event-history-toggle">
+        <button type="button" data-t="showAllEvents">Ver todos los eventos</button>
+    </div>
+</section>
+
+<div class="section-blend pink-to-dark" aria-hidden="true"></div>
+<section class="section gallery-section" id="gallery">
+    <div class="skull-depth" aria-hidden="true">
+        <img class="depth-skull skull-1" src="assets/images/symbol.png" alt="" loading="lazy">
+        <img class="depth-skull skull-2" src="assets/images/symbol.png" alt="" loading="lazy">
+        <img class="depth-skull skull-3" src="assets/images/symbol.png" alt="" loading="lazy">
+        <img class="depth-skull skull-4" src="assets/images/symbol.png" alt="" loading="lazy">
+        <img class="depth-skull skull-5" src="assets/images/symbol.png" alt="" loading="lazy">
+    </div>
+    <div class="section-heading">
+        <div><p class="eyebrow" data-t="galleryEye"></p><h2 data-html="galleryTitle"></h2></div>
+        <p class="section-intro" data-t="galleryDesc"></p>
+    </div>
+    <div class="gallery-grid" id="gallery-grid"></div>
+</section>
+
+<section class="section booking-section" id="booking">
+    <div class="booking-watermarks" aria-hidden="true">
+        <img class="booking-watermark booking-watermark-1" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-2" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-3" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-4" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-5" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-6" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+        <img class="booking-watermark booking-watermark-7" src="assets/images/booking-emblem.png" alt="" loading="lazy">
+    </div>
+    <div class="booking-copy">
+        <p class="eyebrow" data-t="bookingEye"></p>
+        <h2 data-html="bookingTitle"></h2>
+        <p data-t="bookingDesc"></p>
+        <p class="eyebrow" data-t="direct"></p>
+        <a class="booking-email" href="mailto:techno.race17@gmail.com">techno.race17@gmail.com ↗</a>
+        <div class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/racetech_music/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a href="https://soundcloud.com/racetechmusic" target="_blank" rel="noopener noreferrer">SoundCloud ↗</a>
+            <a href="https://www.youtube.com/watch?v=XJjo_B0Bx7A" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        </div>
+        <img src="assets/images/monogram.png" alt="" loading="lazy" class="booking-mark">
+    </div>
+    <form id="booking-form">
+        <div class="form-row">
+            <label><span data-t="formName"></span><input name="name" type="text" autocomplete="organization" id="booking-name" required placeholder="Your name / organisation" maxlength="150"></label>
+            <label><span data-t="formEmail"></span><input name="email" type="email" autocomplete="email" id="booking-email" required placeholder="Your email" minlength="5" maxlength="200"></label>
+        </div>
+        <div class="form-row">
+            <label><span data-t="formDate"></span><input name="date" type="date" id="booking-date" required autocomplete="bday" placeholder="Event date"></label>
+            <label><span data-t="formCity"></span><input name="city" type="text" id="booking-city" autocomplete="off" required placeholder="City / venue" maxlength="200"></label>
+        </div>
+        <label><span data-t="formMessage"></span><textarea name="message" rows="4" required maxlength="3000" autocomplete="no"></textarea></label>
+        <button class="button primary" type="submit" data-t="submit"></button>
+        <p class="form-note" data-t="formNote"></p>
+        <p id="form-feedback" role="status"></p>
+    </form>
+</section>
+
+</main>
+
+<audio id="ambient-audio" preload="metadata" aria-hidden="true" autoplay playsinline loop>
+    <source src="assets/audio/racetech-ambient-30s.mp3?v=39" type="audio/mpeg">
+</audio>
+
+<footer>
+    <img src="assets/images/wordmark.png" alt="RACETECH" width="240" height="44" loading="lazy">
+    <div class="social-links" aria-label="Social media">
+        <a href="https://www.instagram.com/racetech_music/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://soundcloud.com/racetechmusic" target="_blank" rel="noopener noreferrer">SoundCloud ↗</a>
+        <a href="https://www.youtube.com/watch?v=XJjo_B0Bx7A" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+    </div>
+    <p data-t="footer"></p>
+    <a href="#" data-t="top"></a>
+</footer>
+
+<dialog id="event-poster-dialog" aria-label="Resilience Crowd — event poster">
+    <button type="button" class="poster-close" data-poster-close data-aria="close">×</button>
+    <img src="assets/images/resilience-crowd-2026.webp" alt="Resilience Crowd — event poster" loading="lazy" width="1440" height="1440">
+</dialog>
+
+<dialog id="lightbox" aria-label="Media viewer">
+    <button class="lightbox-close" data-close data-aria="close">×</button>
+    <button class="lightbox-prev" data-prev data-aria="prev">←</button>
+    <div class="lightbox-body"></div>
+    <button class="lightbox-next" data-next data-aria="next">→</button>
+    <p class="lightbox-count" aria-live="polite"></p>
+</dialog>
+
+<!-- Scripts at the end for correct DOM readiness -->
+<script defer src="assets/js/media.js?v=15"></script>
+<script defer src="assets/js/app.js?v=39"></script>
+<script defer src="assets/js/form-validation.js"></script>
+<script defer src="assets/js/scroll-motion.js"></script>
+<script defer src="assets/js/event-loader.js"></script>
+</body>
+</html>
